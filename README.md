@@ -1,16 +1,15 @@
-## Hi there 👋
+# WillerAI | System Architect 🛡️
 
-<!--
-**WillerAI/WillerAI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building the next generation of deterministic security for the agentic world. 
+Focusing on the intersection of **High-Performance Systems** and **AI Guardrails**.
 
-Here are some ideas to get you started:
+### 🛠 Current Projects
+- **[MSIK-Kernel](https://github.com/WillerAI/low-level-security-research)**: Low-latency security shim for MCP traffic. Developed in Rust for zero-trust environments.
+- **Legacy Systems**: Hardened Unix infrastructure and automation tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧪 Technical Stack
+- **Languages**: Rust, C++, Assembly, Go.
+- **Expertise**: AI Inference Security, Kernel-level optimization, Prompt Injection mitigation.
+
+---
+*"Security is not a patch; it's the core architecture."*
